@@ -52,13 +52,13 @@ Currently, the following modules are available as of version `0.44`.
 [`auth`]: https://docs.rs/octocrab/latest/octocrab/auth/index.html
 [`actions`]: https://docs.rs/octocrab/latest/octocrab/actions/struct.ActionsHandler.html
 [`activity`]: https://docs.rs/octocrab/latest/octocrab/activity/struct.ActivityHandler.html
-[`apps`]: https://docs.rs/octocrab/latest/octocrab/apps/struct.AppsHandler.html
+[`apps`]: https://docs.rs/octocrab/latest/octocrab/apps/index.html
 [`checks`]: https://docs.rs/octocrab/latest/octocrab/checks/struct.ChecksHandler.html
-[`codes_of_conduct`]: https://docs.rs/octocrab/latest/octocrab/codes_of_conduct/struct.CodesOfConductHandler.html
-[`code_scannings`]: https://docs.rs/octocrab/latest/octocrab/code_scannings/struct.CodeScanningsHandler.html
-[`commits`]: https://docs.rs/octocrab/latest/octocrab/commits/struct.CommitsHandler.html
+[`codes_of_conduct`]: https://docs.rs/octocrab/latest/octocrab/
+[`code_scannings`]: https://docs.rs/octocrab/latest/octocrab/code_scannings/index.html
+[`commits`]: https://docs.rs/octocrab/latest/octocrab/commits/index.html
 [`current`]: https://docs.rs/octocrab/latest/octocrab/current/struct.CurrentAuthHandler.html
-[`events`]: https://docs.rs/octocrab/latest/octocrab/events/struct.EventsHandler.html
+[`events`]: https://docs.rs/octocrab/latest/octocrab/events/index.html
 [`gists`]: https://docs.rs/octocrab/latest/octocrab/gists/struct.GistsHandler.html
 [`gitignore`]: https://docs.rs/octocrab/latest/octocrab/gitignore/struct.GitignoreHandler.html
 [`graphql`]: https://docs.rs/octocrab/latest/octocrab/struct.Octocrab.html#graphql-api
@@ -72,7 +72,7 @@ Currently, the following modules are available as of version `0.44`.
 [`repos`]: https://docs.rs/octocrab/latest/octocrab/repos/struct.RepoHandler.html
 [`search`]: https://docs.rs/octocrab/latest/octocrab/search/struct.SearchHandler.html
 [`teams`]: https://docs.rs/octocrab/latest/octocrab/teams/struct.TeamHandler.html
-[`users`]: https://docs.rs/octocrab/latest/octocrab/users/struct.UsersHandler.html
+[`users`]: https://docs.rs/octocrab/latest/octocrab/users/index.html
 
 #### Getting a Pull Request
 ```rust
